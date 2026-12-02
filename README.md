@@ -28,3 +28,9 @@ The source guide's catalogue capacities are rounded nominal figures: Small, up t
 Please credit: White Doe (2026), *Pet urn size chart and reproducible capacity calculator*, version 1.0.0, and link to the source guide: https://whitedoeurns.com/pages/pet-urn-size-guide
 
 Released under Creative Commons Attribution 4.0 International. Brand names and logos are not included in the data licence. Contact: hello@whitedoeurns.com.
+
+## Related guides from White Doe
+
+- [How much it costs to cremate a dog or cat](https://whitedoeurns.com/pages/pet-cremation-cost): typical individual and communal cremation prices in the UK and US, and what to ask first.
+- [Pet urn size guide](https://whitedoeurns.com/pages/pet-urn-size-guide): the interactive version of this chart, in kg and lb.
+- [Cat headstones and memorial stones](https://whitedoeurns.com/collections/cat-memorial-stones): cast stone markers and portraits for a cat's grave.
